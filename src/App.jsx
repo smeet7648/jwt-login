@@ -9,7 +9,7 @@ import Dashboard from "./pages/Dashboard";
 
 function App() {
   return (
-    <div style={{ textAlign: "center", marginTop: "40px" }}>
+    <div >
       <Navbar />
 
       <Routes>
